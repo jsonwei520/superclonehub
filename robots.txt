@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://superclonehub.github.io/sitemap.xml
+Sitemap: https://jsonwei520.github.io/superclonehub/sitemap.xml
